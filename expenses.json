@@ -1,0 +1,22 @@
+[
+    {
+        "category": "1",
+        "amount": 200.0
+    },
+    {
+        "category": "singing class",
+        "amount": 200.0
+    },
+    {
+        "category": "dance class",
+        "amount": 2000.0
+    },
+    {
+        "category": "singing class",
+        "amount": 3000.0
+    },
+    {
+        "category": "dance class",
+        "amount": 2000.0
+    }
+]

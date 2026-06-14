@@ -1,0 +1,38 @@
+# Expense Tracker Project
+
+Intern ID: CITS3113
+Name: Smikitha.k
+Project Name: Expense Tracker (CSV/JSON)
+
+## Project Description
+This project is a simple Expense Tracker developed using Python. It allows users to add, store, and view their daily expenses. The expense details are saved in a CSV file, making it easy to manage and track spending records.
+
+## Features
+- Add new expenses
+- Store expenses in a CSV file
+- View saved expenses
+- Simple menu-driven interface
+- Easy to use for beginners
+
+## Technologies Used
+- Python
+- CSV Module
+
+## How to Run
+1. Open the project folder in VS Code.
+2. Open the terminal.
+3. Run the following command:
+
+python expense_tracker.py
+
+4. Follow the menu options displayed on the screen.
+
+## Output
+The program allows users to:
+- Add expense details
+- Save expense records
+- View all saved expenses
+- Exit the application
+
+## Conclusion
+The Expense Tracker project helps users manage their expenses efficiently and demonstrates the use of Python file handling and CSV operations.
